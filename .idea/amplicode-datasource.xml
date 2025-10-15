@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodeJpaDataSourceConfig">
+    <data-sources>
+      <data-source id="8c5d7d75-5724-4755-b725-711c670bf18f" name="TestDB" url="jdbc:postgresql://localhost/Cars" driverClass="org.postgresql.Driver" />
+      <data-source id="ac25af10-6960-47df-b342-13386ad79b54" name="DBConnect" url="jdbc:postgresql://localhost/Cars" driverClass="org.postgresql.Driver" />
+    </data-sources>
+  </component>
+</project>
